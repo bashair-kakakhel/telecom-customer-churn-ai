@@ -71,6 +71,15 @@ pip install pytest
 pytest -q
 ```
 
+## Live Streamlit demo
+
+```bash
+pip install -r requirements.txt
+streamlit run streamlit_app.py
+```
+
+Deployed app (Streamlit Community Cloud): connect this GitHub repo and set the main file to `streamlit_app.py`.
+
 ## Experiments
 
 | Experiment | Model | Purpose |
