@@ -1,0 +1,101 @@
+{
+  "random_state": 42,
+  "train_size": 5608,
+  "test_size": 1402,
+  "class_balance": {
+    "counts": {
+      "0": 5153,
+      "1": 1857
+    },
+    "proportions": {
+      "0": 0.7351,
+      "1": 0.2649
+    },
+    "churn_rate": 0.2649
+  },
+  "numeric_features": [
+    "SeniorCitizen",
+    "tenure",
+    "MonthlyCharges",
+    "TotalCharges"
+  ],
+  "categorical_features": [
+    "gender",
+    "Partner",
+    "Dependents",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod"
+  ],
+  "experiments": [
+    {
+      "name": "Exp A \u2014 Baseline Logistic Regression",
+      "model": "baseline_logistic",
+      "metrics": {
+        "accuracy": 0.7439,
+        "precision": 0.5106,
+        "recall": 0.7763,
+        "f1": 0.616
+      },
+      "success": {
+        "recall_ok": true,
+        "f1_ok": true,
+        "both_ok": true
+      }
+    },
+    {
+      "name": "Exp B \u2014 Random Forest",
+      "model": "random_forest",
+      "metrics": {
+        "accuracy": 0.7603,
+        "precision": 0.5337,
+        "recall": 0.7466,
+        "f1": 0.6225
+      },
+      "success": {
+        "recall_ok": true,
+        "f1_ok": true,
+        "both_ok": true
+      }
+    },
+    {
+      "name": "Exp C \u2014 Improved Gradient Boosting",
+      "model": "improved_gbm",
+      "metrics": {
+        "accuracy": 0.806,
+        "precision": 0.6725,
+        "recall": 0.5202,
+        "f1": 0.5866
+      },
+      "success": {
+        "recall_ok": false,
+        "f1_ok": true,
+        "both_ok": false
+      }
+    }
+  ],
+  "selected_model": "random_forest",
+  "selected_metrics": {
+    "accuracy": 0.7603,
+    "precision": 0.5337,
+    "recall": 0.7466,
+    "f1": 0.6225
+  },
+  "eda_interpretations": {
+    "fig1": "About 26.5% of customers churned. The class imbalance means accuracy alone is misleading; recall and F1 for the churn class matter more for retention outreach.",
+    "fig2": "Customers who churn tend to have shorter tenure. Recent customers are a priority segment for early intervention.",
+    "fig3": "Month-to-month contracts show the highest churn rate. Longer contracts are associated with stronger retention.",
+    "fig4": "Churners generally pay higher monthly charges. High-value, at-risk accounts should be prioritised for retention offers.",
+    "fig5": "Tenure and TotalCharges are strongly correlated (expected). MonthlyCharges and tenure show moderate association with churn."
+  },
+  "primary_metric_rationale": "Recall on the churn class is primary because missing a churner (false negative) costs more than contacting a loyal customer. F1 is the secondary balance metric for practical outreach volume."
+}
