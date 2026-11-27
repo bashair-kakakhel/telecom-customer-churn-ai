@@ -1,6 +1,6 @@
 # Presentation Outline (8–10 slides, 7–10 minutes)
 
-1. **Title** — Telecom Customer Churn AI | team names | CUSIT PAI Fall 2026  
+1. **Title** — Telecom Customer Churn AI | Bashair Kakakhel & Minahil Adnan | CUSIT PAI Fall 2026  
 2. **Stakeholder & problem** — retention team; costly churn; intended use  
 3. **Dataset** — IBM Telco sample; licence; quality findings; why suitable  
 4. **Workflow demo** — live: `python -m src.train` excerpt / predict sample  

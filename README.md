@@ -11,7 +11,8 @@ Machine learning project that predicts telecom customer churn to help retention 
 | Field | Value |
 |-------|--------|
 | **GitHub** | https://github.com/bashair-kakakhel/telecom-customer-churn-ai |
-| **Owner / contributor** | [bashair-kakakhel](https://github.com/bashair-kakakhel) |
+| **Owner** | [bashair-kakakhel](https://github.com/bashair-kakakhel) |
+| **Contributors** | [Bashair Kakakhel](https://github.com/bashair-kakakhel), [Minahil Adnan](https://github.com/minahil-adnan) |
 | **Description** | Predict telecom customer churn with a reproducible Python/scikit-learn workflow—EDA, baseline vs improved models, experiments, and stakeholder-ready recommendations for retention teams. |
 | **Topics** | `machine-learning`, `customer-churn`, `scikit-learn`, `pandas`, `eda`, `telecom`, `classification` |
 
@@ -97,9 +98,10 @@ Primary metric for the retention use case: **recall** on the churn class (catch 
 
 Use the model to **rank customers for retention contact**. Do **not** auto-cancel accounts, deny service, or present outputs as certainty. Validate on the organisation’s own anonymised data before any pilot.
 
-## Team / contributor
+## Team / contributors
 
-- **GitHub:** [bashair-kakakhel](https://github.com/bashair-kakakhel)
+- **Bashair Kakakhel** — [bashair-kakakhel](https://github.com/bashair-kakakhel)
+- **Minahil Adnan** — [minahil-adnan](https://github.com/minahil-adnan)
 - Contribution details: `docs/contribution_matrix.md`
 
 ## Licence / data ethics

@@ -4,6 +4,8 @@
 **Institution:** City University of Science & Information Technology (CUSIT)  
 **Domain:** Retail & Business  
 
+**Team:** Bashair Kakakhel ([bashair-kakakhel](https://github.com/bashair-kakakhel)), Minahil Adnan ([minahil-adnan](https://github.com/minahil-adnan))
+
 ## Stakeholder
 
 A fictional telecom service provider’s **Customer Retention / CRM team**. The team must decide which customers to contact with retention offers before they cancel service.

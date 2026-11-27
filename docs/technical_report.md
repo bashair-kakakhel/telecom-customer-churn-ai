@@ -1,7 +1,8 @@
 # Technical Report — Telecom Customer Churn Prediction
 
 **Programming for Artificial Intelligence | Fall 2026 | CUSIT**  
-*(Expand this draft to 8–12 pages for final submission; figures live in `outputs/figures/`.)*
+**Team:** Bashair Kakakhel, Minahil Adnan  
+*(Figures live in `outputs/figures/`. Full Word version: `submission/03_Technical_Report.docx`.)*
 
 ## 1. Executive summary
 

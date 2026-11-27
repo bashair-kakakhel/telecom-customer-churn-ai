@@ -1,5 +1,7 @@
 # Project Log / Meeting Record
 
+**Team:** Bashair Kakakhel, Minahil Adnan
+
 | Date | Milestone | Decisions / work done | Next actions |
 |------|-----------|----------------------|--------------|
 | Week 1–2 | M1 Proposal | Selected Retail & Business — telecom churn; defined recall ≥ 0.70 and F1 ≥ 0.55 | Draft proposal; assign roles |
